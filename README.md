@@ -15,6 +15,14 @@ Install it, open it, press play. No extensions, no DNS changes, no setup.
 
 <br>
 
+<div align="center">
+<img src="https://anitsuki.pages.dev/shots/frieren.webp" alt="Anitsuki Home" width="100%">
+<img src="https://anitsuki.pages.dev/shots/details.webp" alt="Anime page" width="49%">
+<img src="https://anitsuki.pages.dev/shots/idle.webp" alt="Idle screen" width="49%">
+</div>
+
+<br>
+
 ## Overview
 
 Anitsuki is a free desktop application that turns watching anime into a calm, uninterrupted experience. It opens straight into a dark, cinematic interface, remembers where you stopped, and keeps itself up to date in the background.
@@ -45,12 +53,10 @@ There is nothing to configure on first launch. Pick a title and watch it.
 
 ## Installation
 
-1. Open the [latest release](../../releases/latest) and download the installer (`.exe`).
+1. Get the installer from the [download page](https://anitsuki.pages.dev/download.html).
 2. Run the installer.
-3. If Windows SmartScreen shows a warning, select **More info**, then **Run anyway**.
 
-Anitsuki is a new application that is not yet widely downloaded, which is why SmartScreen may flag it. After the first install, updates are delivered automatically.
-
+After the first install, updates are delivered automatically.
 ### Verify your download
 
 Each release lists the SHA-256 checksum of its installer. To check your copy, run this in PowerShell from the folder containing the file:
