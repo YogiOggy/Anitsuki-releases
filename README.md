@@ -17,8 +17,8 @@ Install it, open it, press play. No extensions, no DNS changes, no setup.
 
 <div align="center">
 <img src="https://anitsuki.pages.dev/shots/frieren.webp" alt="Anitsuki Home" width="100%">
-<img src="https://anitsuki.pages.dev/shots/details.webp" alt="Anime page" width="49%">
-<img src="https://anitsuki.pages.dev/shots/idle.webp" alt="Idle screen" width="49%">
+<img src="https://anitsuki.pages.dev/shots/details.webp" alt="Anime page" width="55.5%">
+<img src="https://anitsuki.pages.dev/shots/idle.webp" alt="Idle screen" width="42.5%">
 </div>
 
 <br>
