@@ -9,7 +9,7 @@
 A cinematic desktop anime client for Windows, built for late-night viewing.<br>
 Install it, open it, press play. No extensions, no DNS changes, no setup.
 
-[Download](../../releases/latest) &nbsp;•&nbsp; [Website](https://anitsuki.pages.dev/) &nbsp;•&nbsp; [Telegram](https://t.me/AnitsukiOfficial) &nbsp;•&nbsp; [Privacy](PRIVACY.md)
+[Download](https://anitsuki.pages.dev/download.html) &nbsp;•&nbsp; [Website](https://anitsuki.pages.dev/) &nbsp;•&nbsp; [Telegram](https://t.me/AnitsukiOfficial) &nbsp;•&nbsp; [Privacy](PRIVACY.md)
 
 </div>
 
